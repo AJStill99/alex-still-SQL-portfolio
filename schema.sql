@@ -8,5 +8,5 @@ CREATE TABLE Users (
     created_at TEXT
 );
 
-// Very simple Users table
-// Basic contraints added too 
+-- Very simple Users table
+-- Basic contraints added too  
