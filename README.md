@@ -21,4 +21,29 @@ This database will mock a simple e-commerce site containing:
 - Products 
 - Orders
 
-Further SQL files will document the schema and validation checks
+## QA Validation Tests
+
+All SQL test queries are stored in `qa-tests.sql`.  
+You can run this file in your database to detect data issues, including:
+
+- Duplicate emails  
+- Invalid email format  
+- Weak or short passwords  
+- Invalid roles  
+- Missing critical fields  
+
+**Usage:**  
+1. Open your database tool (I am using DB Browser for sqlite for this).  
+2. Run all queries from `qa-tests.sql`.  
+3. Any returned rows indicate a data issue.
+
+## Findings
+
+1. Duplciate emails - 1 row returned (alice@email.com)
+2. Invalid email - 1 row returned ('')
+3. Short or weak passwords - 3 returned
+4. Invalid roles - 0 rows returned
+5. Missing critical fields - 0 rows returned
+
+
+
